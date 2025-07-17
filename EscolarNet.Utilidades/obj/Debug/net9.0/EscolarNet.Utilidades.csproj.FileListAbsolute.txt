@@ -1,0 +1,11 @@
+C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet.Utilidades\bin\Debug\net9.0\EscolarNet.Utilidades.deps.json
+C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet.Utilidades\bin\Debug\net9.0\EscolarNet.Utilidades.dll
+C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet.Utilidades\bin\Debug\net9.0\EscolarNet.Utilidades.pdb
+C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet.Utilidades\obj\Debug\net9.0\EscolarNet.Utilidades.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet.Utilidades\obj\Debug\net9.0\EscolarNet.Utilidades.AssemblyInfoInputs.cache
+C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet.Utilidades\obj\Debug\net9.0\EscolarNet.Utilidades.AssemblyInfo.cs
+C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet.Utilidades\obj\Debug\net9.0\EscolarNet.Utilidades.csproj.CoreCompileInputs.cache
+C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet.Utilidades\obj\Debug\net9.0\EscolarNet.Utilidades.dll
+C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet.Utilidades\obj\Debug\net9.0\refint\EscolarNet.Utilidades.dll
+C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet.Utilidades\obj\Debug\net9.0\EscolarNet.Utilidades.pdb
+C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet.Utilidades\obj\Debug\net9.0\ref\EscolarNet.Utilidades.dll
