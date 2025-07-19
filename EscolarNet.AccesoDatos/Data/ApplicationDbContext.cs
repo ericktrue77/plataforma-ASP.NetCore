@@ -1,4 +1,5 @@
-﻿using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
+﻿using EscolarNet.Models;
+using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore;
 
 namespace EscolarNet.Data
@@ -9,5 +10,7 @@ namespace EscolarNet.Data
             : base(options)
         {
         }
+
+        public DbSet<Materia> Materias { get; set; }
     }
 }

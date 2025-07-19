@@ -1,12 +1,149 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\pc77\\Desktop\\pataformaescolarNet2\\EscolarNet\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A7E2C204-F23F-4526-B3A5-B85AEA1A53F0}|EscolarNet\\EscolarNet.csproj|c:\\users\\pc77\\desktop\\pataformaescolarnet2\\escolarnet\\escolarnet\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7E2C204-F23F-4526-B3A5-B85AEA1A53F0}|EscolarNet\\EscolarNet.csproj|solutionrelative:escolarnet\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7E2C204-F23F-4526-B3A5-B85AEA1A53F0}|EscolarNet\\EscolarNet.csproj|c:\\users\\pc77\\desktop\\pataformaescolarnet2\\escolarnet\\escolarnet\\wwwroot\\js\\materia.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A7E2C204-F23F-4526-B3A5-B85AEA1A53F0}|EscolarNet\\EscolarNet.csproj|solutionrelative:escolarnet\\wwwroot\\js\\materia.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7E2C204-F23F-4526-B3A5-B85AEA1A53F0}|EscolarNet\\EscolarNet.csproj|c:\\users\\pc77\\desktop\\pataformaescolarnet2\\escolarnet\\escolarnet\\areas\\admin\\controllers\\materiascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7E2C204-F23F-4526-B3A5-B85AEA1A53F0}|EscolarNet\\EscolarNet.csproj|solutionrelative:escolarnet\\areas\\admin\\controllers\\materiascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7E2C204-F23F-4526-B3A5-B85AEA1A53F0}|EscolarNet\\EscolarNet.csproj|c:\\users\\pc77\\desktop\\pataformaescolarnet2\\escolarnet\\escolarnet\\areas\\admin\\views\\materias\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7E2C204-F23F-4526-B3A5-B85AEA1A53F0}|EscolarNet\\EscolarNet.csproj|solutionrelative:escolarnet\\areas\\admin\\views\\materias\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7E2C204-F23F-4526-B3A5-B85AEA1A53F0}|EscolarNet\\EscolarNet.csproj|c:\\users\\pc77\\desktop\\pataformaescolarnet2\\escolarnet\\escolarnet\\areas\\admin\\views\\materias\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7E2C204-F23F-4526-B3A5-B85AEA1A53F0}|EscolarNet\\EscolarNet.csproj|solutionrelative:escolarnet\\areas\\admin\\views\\materias\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7E2C204-F23F-4526-B3A5-B85AEA1A53F0}|EscolarNet\\EscolarNet.csproj|c:\\users\\pc77\\desktop\\pataformaescolarnet2\\escolarnet\\escolarnet\\views\\shared\\_vistacrearvolver.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7E2C204-F23F-4526-B3A5-B85AEA1A53F0}|EscolarNet\\EscolarNet.csproj|solutionrelative:escolarnet\\views\\shared\\_vistacrearvolver.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7E2C204-F23F-4526-B3A5-B85AEA1A53F0}|EscolarNet\\EscolarNet.csproj|c:\\users\\pc77\\desktop\\pataformaescolarnet2\\escolarnet\\escolarnet\\areas\\admin\\views\\materias\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7E2C204-F23F-4526-B3A5-B85AEA1A53F0}|EscolarNet\\EscolarNet.csproj|solutionrelative:escolarnet\\areas\\admin\\views\\materias\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3908E52C-3AEB-4F9A-BC05-BF225008D60A}|EscolarNet.Models\\EscolarNet.Models.csproj|c:\\users\\pc77\\desktop\\pataformaescolarnet2\\escolarnet\\escolarnet.models\\materia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3908E52C-3AEB-4F9A-BC05-BF225008D60A}|EscolarNet.Models\\EscolarNet.Models.csproj|solutionrelative:escolarnet.models\\materia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\pc77\\Desktop\\pataformaescolarNet2\\EscolarNet\\EscolarNet\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "EscolarNet\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\pc77\\Desktop\\pataformaescolarNet2\\EscolarNet\\EscolarNet\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "EscolarNet\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAAAIMAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-19T01:40:44.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "materia.js",
+              "DocumentMoniker": "C:\\Users\\pc77\\Desktop\\pataformaescolarNet2\\EscolarNet\\EscolarNet\\wwwroot\\js\\materia.js",
+              "RelativeDocumentMoniker": "EscolarNet\\wwwroot\\js\\materia.js",
+              "ToolTip": "C:\\Users\\pc77\\Desktop\\pataformaescolarNet2\\EscolarNet\\EscolarNet\\wwwroot\\js\\materia.js",
+              "RelativeToolTip": "EscolarNet\\wwwroot\\js\\materia.js",
+              "ViewState": "AgIAADsAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-07-19T01:39:00.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\pc77\\Desktop\\pataformaescolarNet2\\EscolarNet\\EscolarNet\\Areas\\Admin\\Views\\Materias\\Edit.cshtml",
+              "RelativeDocumentMoniker": "EscolarNet\\Areas\\Admin\\Views\\Materias\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\pc77\\Desktop\\pataformaescolarNet2\\EscolarNet\\EscolarNet\\Areas\\Admin\\Views\\Materias\\Edit.cshtml",
+              "RelativeToolTip": "EscolarNet\\Areas\\Admin\\Views\\Materias\\Edit.cshtml",
+              "ViewState": "AgIAADkAAAAAAAAAAAAYwD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-19T01:21:55.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_VistaCrearVolver.cshtml",
+              "DocumentMoniker": "C:\\Users\\pc77\\Desktop\\pataformaescolarNet2\\EscolarNet\\EscolarNet\\Views\\Shared\\_VistaCrearVolver.cshtml",
+              "RelativeDocumentMoniker": "EscolarNet\\Views\\Shared\\_VistaCrearVolver.cshtml",
+              "ToolTip": "C:\\Users\\pc77\\Desktop\\pataformaescolarNet2\\EscolarNet\\EscolarNet\\Views\\Shared\\_VistaCrearVolver.cshtml",
+              "RelativeToolTip": "EscolarNet\\Views\\Shared\\_VistaCrearVolver.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-18T21:23:06.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Materia.cs",
+              "DocumentMoniker": "C:\\Users\\pc77\\Desktop\\pataformaescolarNet2\\EscolarNet\\EscolarNet.Models\\Materia.cs",
+              "RelativeDocumentMoniker": "EscolarNet.Models\\Materia.cs",
+              "ToolTip": "C:\\Users\\pc77\\Desktop\\pataformaescolarNet2\\EscolarNet\\EscolarNet.Models\\Materia.cs",
+              "RelativeToolTip": "EscolarNet.Models\\Materia.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBwAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T21:16:54.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\pc77\\Desktop\\pataformaescolarNet2\\EscolarNet\\EscolarNet\\Areas\\Admin\\Views\\Materias\\Index.cshtml",
+              "RelativeDocumentMoniker": "EscolarNet\\Areas\\Admin\\Views\\Materias\\Index.cshtml",
+              "ToolTip": "C:\\Users\\pc77\\Desktop\\pataformaescolarNet2\\EscolarNet\\EscolarNet\\Areas\\Admin\\Views\\Materias\\Index.cshtml",
+              "RelativeToolTip": "EscolarNet\\Areas\\Admin\\Views\\Materias\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-18T21:12:51.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\pc77\\Desktop\\pataformaescolarNet2\\EscolarNet\\EscolarNet\\Areas\\Admin\\Views\\Materias\\Create.cshtml",
+              "RelativeDocumentMoniker": "EscolarNet\\Areas\\Admin\\Views\\Materias\\Create.cshtml",
+              "ToolTip": "C:\\Users\\pc77\\Desktop\\pataformaescolarNet2\\EscolarNet\\EscolarNet\\Areas\\Admin\\Views\\Materias\\Create.cshtml",
+              "RelativeToolTip": "EscolarNet\\Areas\\Admin\\Views\\Materias\\Create.cshtml",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAIwDwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-18T21:11:38.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MateriasController.cs",
+              "DocumentMoniker": "C:\\Users\\pc77\\Desktop\\pataformaescolarNet2\\EscolarNet\\EscolarNet\\Areas\\Admin\\Controllers\\MateriasController.cs",
+              "RelativeDocumentMoniker": "EscolarNet\\Areas\\Admin\\Controllers\\MateriasController.cs",
+              "ToolTip": "C:\\Users\\pc77\\Desktop\\pataformaescolarNet2\\EscolarNet\\EscolarNet\\Areas\\Admin\\Controllers\\MateriasController.cs",
+              "RelativeToolTip": "EscolarNet\\Areas\\Admin\\Controllers\\MateriasController.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAkwFoAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T21:10:11.71Z"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

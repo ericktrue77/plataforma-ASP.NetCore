@@ -1,0 +1,77 @@
+﻿@model EscolarNet.Models.Materia
+
+@{
+    ViewData["Title"] = "Crear Materia";
+}
+
+<br />
+<br />
+<h3 class="text-center">Crear una nueva categoría</h3>
+<form method="POST" asp-action="Create">
+    <div class="row px-2 offset-1 border">
+        <div asp-validation-summary="All" class="text-danger"></div>
+
+        <div class="col-10 offset-1 mt-4">
+            <div class="form-group row">
+                <div class="col-4">
+                    <label asp-for="Nombre_Materia"></label>
+                </div>
+                <div class="col-8">
+                    <input asp-for="Nombre_Materia" class="form-control" placeholder="Ingresa el nombre" />
+                    <span asp-validation-for="Nombre_Materia" class="text-danger"></span>
+                </div>
+            </div>
+
+            <br />
+
+            <div class="form-group row">
+                <div class="col-4">
+                    <label asp-for="Nombre_Carrera"></label>
+                </div>
+                <div class="col-8">
+                    <input asp-for="Nombre_Carrera" class="form-control" placeholder="Selecciona la Carrera" />
+                    <span asp-validation-for="Nombre_Carrera" class="text-danger"></span>
+                </div>
+            </div>
+            <br />
+
+            <div class="form-group row">
+                <div class="col-4">
+                    <label asp-for="Tipo_Materia"></label>
+                </div>
+                <div class="col-8">
+                    <input asp-for="Tipo_Materia" class="form-control" placeholder="Tipo de Materia" />
+                    <span asp-validation-for="Tipo_Materia" class="text-danger"></span>
+                </div>
+            </div>
+            <br />
+
+            <div class="form-group row">
+                <div class="col-4">
+                    <label asp-for="Cuatrimestre_Materia"></label>
+                </div>
+                <div class="col-8">
+                    <input asp-for="Cuatrimestre_Materia" class="form-control" placeholder="Selecciona el Cuatrimestre" />
+                    <span asp-validation-for="Cuatrimestre_Materia" class="text-danger"></span>
+                </div>
+            </div>
+
+   
+
+            <br />
+
+            <div class="form-group-row">
+                <div class="col-8">
+                     <partial name="_VistaCrearVolver" /> 
+                </div>
+            </div>
+        </div>
+
+    </div>
+</form>
+
+@section Scripts {
+    @{
+        <partial name="_ValidationScriptsPartial" />
+    }
+}

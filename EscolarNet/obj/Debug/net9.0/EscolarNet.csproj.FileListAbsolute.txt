@@ -410,3 +410,4 @@ C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\bin\Debug\net9.
 C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\bin\Debug\net9.0\EscolarNet.Models.pdb
 C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\bin\Debug\net9.0\EscolarNet.Utilidades.pdb
 C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\obj\Debug\net9.0\compressed\xa4pqjjpgk-ghgk6u8xft.gz
+C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\obj\Debug\net9.0\compressed\v501k8n431-wso8nrmmur.gz
