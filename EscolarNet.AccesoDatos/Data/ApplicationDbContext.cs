@@ -12,5 +12,6 @@ namespace EscolarNet.Data
         }
 
         public DbSet<Materia> Materias { get; set; }
+        public DbSet<AplicationUser> AplicationUser { get; set; }
     }
 }

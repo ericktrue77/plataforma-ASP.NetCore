@@ -1055,6 +1055,9 @@
         }
       },
       "EscolarNet.Models/1.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Identity.Stores": "9.0.5"
+        },
         "runtime": {
           "EscolarNet.Models.dll": {
             "assemblyVersion": "1.0.0.0",

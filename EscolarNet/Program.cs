@@ -1,8 +1,9 @@
+using EscolarNet.AccesoDatos.Data.Repository;
+using EscolarNet.AccesoDatos.Data.Repository.IRepository;
+using EscolarNet.Data;
+using EscolarNet.Models;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
-using EscolarNet.Data;
-using EscolarNet.AccesoDatos.Data.Repository.IRepository;
-using EscolarNet.AccesoDatos.Data.Repository;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -12,8 +13,12 @@ builder.Services.AddDbContext<ApplicationDbContext>(options =>
     options.UseSqlServer(connectionString));
 builder.Services.AddDatabaseDeveloperPageExceptionFilter();
 
-builder.Services.AddDefaultIdentity<IdentityUser>(options => options.SignIn.RequireConfirmedAccount = true)
-    .AddEntityFrameworkStores<ApplicationDbContext>();
+builder.Services.AddDefaultIdentity<AplicationUser>(options => options.SignIn.RequireConfirmedAccount = false)
+    .AddEntityFrameworkStores<ApplicationDbContext>()
+    .AddDefaultUI();
+
+
+
 builder.Services.AddControllersWithViews();
 
 

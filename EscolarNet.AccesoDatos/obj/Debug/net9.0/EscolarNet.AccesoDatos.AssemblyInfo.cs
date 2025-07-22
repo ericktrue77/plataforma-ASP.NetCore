@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EscolarNet.AccesoDatos")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c6f28fb3487f84657f61e44b707de22380e65d22")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3a22226fe5118a357386208862ba57bab88cca82")]
 [assembly: System.Reflection.AssemblyProductAttribute("EscolarNet.AccesoDatos")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EscolarNet.AccesoDatos")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
