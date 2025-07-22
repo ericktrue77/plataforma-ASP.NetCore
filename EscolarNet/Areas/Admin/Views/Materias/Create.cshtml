@@ -29,7 +29,14 @@
                     <label asp-for="Nombre_Carrera"></label>
                 </div>
                 <div class="col-8">
-                    <input asp-for="Nombre_Carrera" class="form-control" placeholder="Selecciona la Carrera" />
+                    <select asp-for="Nombre_Carrera" class="form-control">
+                        <option value="">-- Selecciona una carrera --</option>
+                        <option value="Licenciatura en Pedagogia">Licenciatura en Pedagogía</option>
+                        <option value="Licenciatura en Derecho">Licenciatura en Derecho</option>
+                        <option value="Licenciatura en Administracion">Licenciatura en Administración</option>
+                        <option value="Ingenieria en Sistemas Computacionales">Ingeniería en Sistemas Computacionales</option>
+                    </select>
+
                     <span asp-validation-for="Nombre_Carrera" class="text-danger"></span>
                 </div>
             </div>
@@ -40,7 +47,12 @@
                     <label asp-for="Tipo_Materia"></label>
                 </div>
                 <div class="col-8">
-                    <input asp-for="Tipo_Materia" class="form-control" placeholder="Tipo de Materia" />
+                    <select asp-for="Tipo_Materia" class="form-control">
+                        <option value="">-- Selecciona el Tipo --</option>
+                        <option value="Obligatoria">Obligatoria</option>
+                        <option value="Optativa">Optativa</option>
+                    </select>
+
                     <span asp-validation-for="Tipo_Materia" class="text-danger"></span>
                 </div>
             </div>
@@ -51,7 +63,18 @@
                     <label asp-for="Cuatrimestre_Materia"></label>
                 </div>
                 <div class="col-8">
-                    <input asp-for="Cuatrimestre_Materia" class="form-control" placeholder="Selecciona el Cuatrimestre" />
+                    <select asp-for="Cuatrimestre_Materia" class="form-control">
+                        <option value="">-- Selecciona el Cuatrimestre --</option>
+                        <option value="Cuatrimestre 1">Cuatrimestre 1</option>
+                        <option value="Cuatrimestre 2">Cuatrimestre 2</option>
+                        <option value="Cuatrimestre 3">Cuatrimestre 3</option>
+                        <option value="Cuatrimestre 4">Cuatrimestre 4</option>
+                        <option value="Cuatrimestre 5">Cuatrimestre 5</option>
+                        <option value="Cuatrimestre 6">Cuatrimestre 6</option>
+                        <option value="Cuatrimestre 7">Cuatrimestre 7</option>
+                        <option value="Cuatrimestre 8">Cuatrimestre 8</option>
+                        <option value="Cuatrimestre 9">Cuatrimestre 9</option>
+                    </select>
                     <span asp-validation-for="Cuatrimestre_Materia" class="text-danger"></span>
                 </div>
             </div>
