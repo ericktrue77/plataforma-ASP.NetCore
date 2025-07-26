@@ -9,6 +9,7 @@ namespace EscolarNet.AccesoDatos.Data.Repository.IRepository
     public interface IContenedorTrabajo : IDisposable
     {
         IMateriaRepository Materia {  get; }
+        IUsuarioRepository Usuario { get; }
         void Save();
     }
 }

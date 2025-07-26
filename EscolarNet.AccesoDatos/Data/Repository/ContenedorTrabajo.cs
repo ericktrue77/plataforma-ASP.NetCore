@@ -15,9 +15,12 @@ namespace EscolarNet.AccesoDatos.Data.Repository
         {
             _db = db;
             Materia = new MateriaRepository(_db);
+            Usuario = new UsuarioRepository(_db);
         }
 
         public IMateriaRepository Materia { get; private set; }
+
+        public IUsuarioRepository Usuario { get; private set; }
 
         public void Dispose()
         {

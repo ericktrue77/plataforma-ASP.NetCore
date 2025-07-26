@@ -59,6 +59,10 @@ namespace EscolarNet.Areas.Identity.Pages.Account.Manage
             [Phone]
             [Display(Name = "Phone number")]
             public string PhoneNumber { get; set; }
+
+            //campos agregados por miguelito
+            [Required(ErrorMessage = "El nombre es Obligatorio")]
+            public string Nombre { get; set; }
         }
 
         private async Task LoadAsync(AplicationUser user)
@@ -70,13 +74,15 @@ namespace EscolarNet.Areas.Identity.Pages.Account.Manage
 
             Input = new InputModel
             {
-                PhoneNumber = phoneNumber
+                PhoneNumber = phoneNumber,
+                Nombre = user.Nombre
             };
         }
 
         public async Task<IActionResult> OnGetAsync()
         {
             var user = await _userManager.GetUserAsync(User);
+            
             if (user == null)
             {
                 return NotFound($"Unable to load user with ID '{_userManager.GetUserId(User)}'.");
@@ -89,6 +95,7 @@ namespace EscolarNet.Areas.Identity.Pages.Account.Manage
         public async Task<IActionResult> OnPostAsync()
         {
             var user = await _userManager.GetUserAsync(User);
+            
             if (user == null)
             {
                 return NotFound($"Unable to load user with ID '{_userManager.GetUserId(User)}'.");
@@ -96,6 +103,7 @@ namespace EscolarNet.Areas.Identity.Pages.Account.Manage
 
             if (!ModelState.IsValid)
             {
+                
                 await LoadAsync(user);
                 return Page();
             }
@@ -107,6 +115,17 @@ namespace EscolarNet.Areas.Identity.Pages.Account.Manage
                 if (!setPhoneResult.Succeeded)
                 {
                     StatusMessage = "Unexpected error when trying to set phone number.";
+                    return RedirectToPage();
+                }
+            }
+
+            if (user.Nombre != Input.Nombre)
+            {
+                user.Nombre = Input.Nombre;
+                var updateResult = await _userManager.UpdateAsync(user);
+                if (!updateResult.Succeeded)
+                {
+                    StatusMessage = "Unexpected error when trying to update name.";
                     return RedirectToPage();
                 }
             }

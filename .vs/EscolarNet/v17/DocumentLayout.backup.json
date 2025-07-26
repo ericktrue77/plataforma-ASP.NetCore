@@ -3,32 +3,24 @@
   "WorkspaceRootPath": "C:\\Users\\pc77\\Desktop\\pataformaescolarNet2\\EscolarNet\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A7E2C204-F23F-4526-B3A5-B85AEA1A53F0}|EscolarNet\\EscolarNet.csproj|c:\\users\\pc77\\desktop\\pataformaescolarnet2\\escolarnet\\escolarnet\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A7E2C204-F23F-4526-B3A5-B85AEA1A53F0}|EscolarNet\\EscolarNet.csproj|solutionrelative:escolarnet\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A7E2C204-F23F-4526-B3A5-B85AEA1A53F0}|EscolarNet\\EscolarNet.csproj|c:\\users\\pc77\\desktop\\pataformaescolarnet2\\escolarnet\\escolarnet\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A7E2C204-F23F-4526-B3A5-B85AEA1A53F0}|EscolarNet\\EscolarNet.csproj|solutionrelative:escolarnet\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A7E2C204-F23F-4526-B3A5-B85AEA1A53F0}|EscolarNet\\EscolarNet.csproj|c:\\users\\pc77\\desktop\\pataformaescolarnet2\\escolarnet\\escolarnet\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{A7E2C204-F23F-4526-B3A5-B85AEA1A53F0}|EscolarNet\\EscolarNet.csproj|solutionrelative:escolarnet\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A7E2C204-F23F-4526-B3A5-B85AEA1A53F0}|EscolarNet\\EscolarNet.csproj|c:\\users\\pc77\\desktop\\pataformaescolarnet2\\escolarnet\\escolarnet\\areas\\admin\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7E2C204-F23F-4526-B3A5-B85AEA1A53F0}|EscolarNet\\EscolarNet.csproj|solutionrelative:escolarnet\\areas\\admin\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3908E52C-3AEB-4F9A-BC05-BF225008D60A}|EscolarNet.Models\\EscolarNet.Models.csproj|c:\\users\\pc77\\desktop\\pataformaescolarnet2\\escolarnet\\escolarnet.models\\aplicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3908E52C-3AEB-4F9A-BC05-BF225008D60A}|EscolarNet.Models\\EscolarNet.Models.csproj|solutionrelative:escolarnet.models\\aplicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A7E2C204-F23F-4526-B3A5-B85AEA1A53F0}|EscolarNet\\EscolarNet.csproj|c:\\users\\pc77\\desktop\\pataformaescolarnet2\\escolarnet\\escolarnet\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7E2C204-F23F-4526-B3A5-B85AEA1A53F0}|EscolarNet\\EscolarNet.csproj|solutionrelative:escolarnet\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A7E2C204-F23F-4526-B3A5-B85AEA1A53F0}|EscolarNet\\EscolarNet.csproj|c:\\users\\pc77\\desktop\\pataformaescolarnet2\\escolarnet\\escolarnet\\areas\\identity\\pages\\account\\manage\\_managenav.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{A7E2C204-F23F-4526-B3A5-B85AEA1A53F0}|EscolarNet\\EscolarNet.csproj|solutionrelative:escolarnet\\areas\\identity\\pages\\account\\manage\\_managenav.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A7E2C204-F23F-4526-B3A5-B85AEA1A53F0}|EscolarNet\\EscolarNet.csproj|c:\\users\\pc77\\desktop\\pataformaescolarnet2\\escolarnet\\escolarnet\\areas\\admin\\controllers\\materiascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7E2C204-F23F-4526-B3A5-B85AEA1A53F0}|EscolarNet\\EscolarNet.csproj|solutionrelative:escolarnet\\areas\\admin\\controllers\\materiascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A7E2C204-F23F-4526-B3A5-B85AEA1A53F0}|EscolarNet\\EscolarNet.csproj|c:\\users\\pc77\\desktop\\pataformaescolarnet2\\escolarnet\\escolarnet\\areas\\identity\\pages\\account\\externallogin.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A7E2C204-F23F-4526-B3A5-B85AEA1A53F0}|EscolarNet\\EscolarNet.csproj|solutionrelative:escolarnet\\areas\\identity\\pages\\account\\externallogin.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{33FE0133-08B3-41D5-9DE6-5F0C56B05F12}|EscolarNet.AccesoDatos\\EscolarNet.AccesoDatos.csproj|c:\\users\\pc77\\desktop\\pataformaescolarnet2\\escolarnet\\escolarnet.accesodatos\\migrations\\20250722041024_agregandonombreausers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{33FE0133-08B3-41D5-9DE6-5F0C56B05F12}|EscolarNet.AccesoDatos\\EscolarNet.AccesoDatos.csproj|solutionrelative:escolarnet.accesodatos\\migrations\\20250722041024_agregandonombreausers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A7E2C204-F23F-4526-B3A5-B85AEA1A53F0}|EscolarNet\\EscolarNet.csproj|c:\\users\\pc77\\desktop\\pataformaescolarnet2\\escolarnet\\escolarnet\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7E2C204-F23F-4526-B3A5-B85AEA1A53F0}|EscolarNet\\EscolarNet.csproj|solutionrelative:escolarnet\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -43,89 +35,67 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\pc77\\Desktop\\pataformaescolarNet2\\EscolarNet\\EscolarNet\\Program.cs",
-              "RelativeDocumentMoniker": "EscolarNet\\Program.cs",
-              "ToolTip": "C:\\Users\\pc77\\Desktop\\pataformaescolarNet2\\EscolarNet\\EscolarNet\\Program.cs",
-              "RelativeToolTip": "EscolarNet\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAYAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-22T04:47:35.404Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
               "Title": "Register.cshtml.cs",
               "DocumentMoniker": "C:\\Users\\pc77\\Desktop\\pataformaescolarNet2\\EscolarNet\\EscolarNet\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
               "RelativeDocumentMoniker": "EscolarNet\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
               "ToolTip": "C:\\Users\\pc77\\Desktop\\pataformaescolarNet2\\EscolarNet\\EscolarNet\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
               "RelativeToolTip": "EscolarNet\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
-              "ViewState": "AgIAAHIAAAAAAAAAAAA3wIoAAAARAAAAAAAAAA==",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABkAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-22T03:39:46.977Z",
+              "WhenOpened": "2025-07-24T18:20:33.852Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "20250722041024_agregandoNombreAUsers.cs",
-              "DocumentMoniker": "C:\\Users\\pc77\\Desktop\\pataformaescolarNet2\\EscolarNet\\EscolarNet.AccesoDatos\\Migrations\\20250722041024_agregandoNombreAUsers.cs",
-              "RelativeDocumentMoniker": "EscolarNet.AccesoDatos\\Migrations\\20250722041024_agregandoNombreAUsers.cs",
-              "ToolTip": "C:\\Users\\pc77\\Desktop\\pataformaescolarNet2\\EscolarNet\\EscolarNet.AccesoDatos\\Migrations\\20250722041024_agregandoNombreAUsers.cs",
-              "RelativeToolTip": "EscolarNet.AccesoDatos\\Migrations\\20250722041024_agregandoNombreAUsers.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAqwAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "UsuariosController.cs",
+              "DocumentMoniker": "C:\\Users\\pc77\\Desktop\\pataformaescolarNet2\\EscolarNet\\EscolarNet\\Areas\\Admin\\Controllers\\UsuariosController.cs",
+              "RelativeDocumentMoniker": "EscolarNet\\Areas\\Admin\\Controllers\\UsuariosController.cs",
+              "ToolTip": "C:\\Users\\pc77\\Desktop\\pataformaescolarNet2\\EscolarNet\\EscolarNet\\Areas\\Admin\\Controllers\\UsuariosController.cs",
+              "RelativeToolTip": "EscolarNet\\Areas\\Admin\\Controllers\\UsuariosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-22T04:10:25.221Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "AplicationUser.cs",
-              "DocumentMoniker": "C:\\Users\\pc77\\Desktop\\pataformaescolarNet2\\EscolarNet\\EscolarNet.Models\\AplicationUser.cs",
-              "RelativeDocumentMoniker": "EscolarNet.Models\\AplicationUser.cs",
-              "ToolTip": "C:\\Users\\pc77\\Desktop\\pataformaescolarNet2\\EscolarNet\\EscolarNet.Models\\AplicationUser.cs",
-              "RelativeToolTip": "EscolarNet.Models\\AplicationUser.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-22T03:40:40.971Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "_ManageNav.cshtml",
-              "DocumentMoniker": "C:\\Users\\pc77\\Desktop\\pataformaescolarNet2\\EscolarNet\\EscolarNet\\Areas\\Identity\\Pages\\Account\\Manage\\_ManageNav.cshtml",
-              "RelativeDocumentMoniker": "EscolarNet\\Areas\\Identity\\Pages\\Account\\Manage\\_ManageNav.cshtml",
-              "ToolTip": "C:\\Users\\pc77\\Desktop\\pataformaescolarNet2\\EscolarNet\\EscolarNet\\Areas\\Identity\\Pages\\Account\\Manage\\_ManageNav.cshtml",
-              "RelativeToolTip": "EscolarNet\\Areas\\Identity\\Pages\\Account\\Manage\\_ManageNav.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAzAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-07-22T03:40:24.277Z"
+              "WhenOpened": "2025-07-24T18:18:24.376Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Register.cshtml",
-              "DocumentMoniker": "C:\\Users\\pc77\\Desktop\\pataformaescolarNet2\\EscolarNet\\EscolarNet\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
-              "RelativeDocumentMoniker": "EscolarNet\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
-              "ToolTip": "C:\\Users\\pc77\\Desktop\\pataformaescolarNet2\\EscolarNet\\EscolarNet\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
-              "RelativeToolTip": "EscolarNet\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
-              "ViewState": "AgIAABUAAAAAAAAAAAAAABkAAAALAAAAAAAAAA==",
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\pc77\\Desktop\\pataformaescolarNet2\\EscolarNet\\EscolarNet\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "EscolarNet\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "C:\\Users\\pc77\\Desktop\\pataformaescolarNet2\\EscolarNet\\EscolarNet\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "EscolarNet\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAqwB8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-07-22T03:27:05.653Z",
+              "WhenOpened": "2025-07-24T18:17:51.165Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "ExternalLogin.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\pc77\\Desktop\\pataformaescolarNet2\\EscolarNet\\EscolarNet\\Areas\\Identity\\Pages\\Account\\ExternalLogin.cshtml.cs",
-              "RelativeDocumentMoniker": "EscolarNet\\Areas\\Identity\\Pages\\Account\\ExternalLogin.cshtml.cs",
-              "ToolTip": "C:\\Users\\pc77\\Desktop\\pataformaescolarNet2\\EscolarNet\\EscolarNet\\Areas\\Identity\\Pages\\Account\\ExternalLogin.cshtml.cs",
-              "RelativeToolTip": "EscolarNet\\Areas\\Identity\\Pages\\Account\\ExternalLogin.cshtml.cs",
-              "ViewState": "AgIAAMIAAAAAAAAAAAAswMwAAABCAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "MateriasController.cs",
+              "DocumentMoniker": "C:\\Users\\pc77\\Desktop\\pataformaescolarNet2\\EscolarNet\\EscolarNet\\Areas\\Admin\\Controllers\\MateriasController.cs",
+              "RelativeDocumentMoniker": "EscolarNet\\Areas\\Admin\\Controllers\\MateriasController.cs",
+              "ToolTip": "C:\\Users\\pc77\\Desktop\\pataformaescolarNet2\\EscolarNet\\EscolarNet\\Areas\\Admin\\Controllers\\MateriasController.cs",
+              "RelativeToolTip": "EscolarNet\\Areas\\Admin\\Controllers\\MateriasController.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAowGEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-22T03:49:46.855Z"
+              "WhenOpened": "2025-07-24T18:13:31.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\pc77\\Desktop\\pataformaescolarNet2\\EscolarNet\\EscolarNet\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "EscolarNet\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\pc77\\Desktop\\pataformaescolarNet2\\EscolarNet\\EscolarNet\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "EscolarNet\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-23T19:48:07.459Z",
+              "EditorCaption": ""
             }
           ]
         }

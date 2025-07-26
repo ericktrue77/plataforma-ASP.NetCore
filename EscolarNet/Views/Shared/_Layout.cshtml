@@ -1,4 +1,5 @@
-﻿<!DOCTYPE html>
+﻿@using EscolarNet.Utilidades
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="utf-8" />
@@ -44,6 +45,8 @@
                             <a class="nav-link text-white admin-only" href="Registrar.html">Registrar</a>
                         </li>
                         <!-- Dropdown Accesos -->
+                        
+
                         <li class="nav-item dropdown">
                             <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
                                 Accesos
@@ -51,12 +54,16 @@
 
 
                             <ul class="dropdown-menu">
-
-                                <li><a class="dropdown-item admin-only" asp-area="Admin" asp-controller="Materias" asp-action="Index">Materias</a></li>
                                 <li><a class="dropdown-item admin-only" asp-area="Admin" asp-controller="Calificaciones" asp-action="Index">Ver Calificaciones</a></li>
+                                <!--Autenticacion para roles-->
+                                @if (User.IsInRole(CNT.Administrador))
+                                {
+                                <li><a class="dropdown-item admin-only" asp-area="Admin" asp-controller="Materias" asp-action="Index">Materias</a></li>
                                 <li><a class="dropdown-item admin-only" asp-area="Admin" asp-controller="AsignarCalificaciones" asp-action="Index">Asignar Calificaciones</a></li>
                                 <li><a class="dropdown-item admin-only" asp-area="Admin" asp-controller="Usuarios" asp-action="Index">Usuarios</a></li>
                                 <li><a class="dropdown-item admin-only" asp-area="Admin" asp-controller="Sliders" asp-action="Index">Sliders</a></li>
+
+                                }
                             </ul>
                         </li>
 
