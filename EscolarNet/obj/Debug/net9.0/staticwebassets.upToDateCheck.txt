@@ -4,6 +4,7 @@ C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\wwwroot\lib\jqu
 C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
 C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
 C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
+C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\wwwroot\js\verCalificaciones.js
 C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\wwwroot\js\site.js
 C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
 C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
@@ -23,6 +24,7 @@ C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\wwwroot\lib\jqu
 C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\wwwroot\lib\bootstrap\dist\css\bootstrap.css
 C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
 C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\wwwroot\css\site.css
+C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\wwwroot\js\materiasFiltradas.js
 C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
 C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\wwwroot\lib\jquery\dist\jquery.slim.min.map
 C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
@@ -38,6 +40,7 @@ C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\wwwroot\lib\boo
 C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
 C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
 C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
+C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\wwwroot\js\calificacionesAlumno.js
 C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\wwwroot\favicon.ico
 C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
 C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\wwwroot\lib\jquery\LICENSE.txt
@@ -61,12 +64,21 @@ C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\wwwroot\lib\jqu
 C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
 C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
 C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\wwwroot\lib\bootstrap\dist\css\Bootstrap5.min.css
+C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\wwwroot\js\calificaciones.js
 C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js
 wwwroot\css\site.css
 wwwroot\favicon.ico
+wwwroot\imagenes\banner.jpg
+wwwroot\imagenes\card1.jpg
+wwwroot\imagenes\card2.jpg
+wwwroot\imagenes\card3.jpg
 wwwroot\imagenes\logo.png
+wwwroot\js\calificaciones.js
+wwwroot\js\calificacionesAlumno.js
 wwwroot\js\materia.js
+wwwroot\js\materiasFiltradas.js
 wwwroot\js\site.js
+wwwroot\js\verCalificaciones.js
 wwwroot\lib\bootstrap\dist\css\bootstrap.css
 wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
 wwwroot\lib\bootstrap\dist\css\bootstrap.min.css

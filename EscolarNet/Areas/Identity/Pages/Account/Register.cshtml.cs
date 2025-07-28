@@ -23,7 +23,7 @@ using System.Threading.Tasks;
 
 namespace EscolarNet.Areas.Identity.Pages.Account
 {
-    [Authorize(Roles = "Administrador")]
+    [Authorize(Roles = "Admin")]
     public class RegisterModel : PageModel
     {
         private readonly SignInManager<AplicationUser> _signInManager;

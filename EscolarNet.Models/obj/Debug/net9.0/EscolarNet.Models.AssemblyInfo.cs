@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EscolarNet.Models")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b60c5336b9219f6fb82c9abc27edfff8d76f34bf")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+04a4c51afee097c68d8b1a0bf5a66aedabd7c759")]
 [assembly: System.Reflection.AssemblyProductAttribute("EscolarNet.Models")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EscolarNet.Models")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

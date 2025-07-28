@@ -1,0 +1,33 @@
+﻿@{
+    ViewData["Title"] = "Seleccionar Materia";
+    var carreraAlumno = TempData["CarreraAlumno"]?.ToString();
+    var idAlumno = TempData["IdAlumnoSeleccionado"]?.ToString();
+}
+
+<a asp-action="Index" class="btn btn-warning text-white m-2">Cancelar</a>
+
+<a asp-action="VerCalificaciones" asp-route-idAlumno="@idAlumno" class="btn btn-warning text-white m-2">
+    Ver Calificaciones
+</a>
+
+<input type="hidden" id="carreraAlumno" value="@carreraAlumno" />
+<input type="hidden" id="idAlumnoSeleccionado" value="@idAlumno" />
+
+<div class="container mt-4">
+    <h3 class="text-primary">Materias de @carreraAlumno</h3>
+
+    <table id="tblMateriasFiltradas" class="table table-striped table-bordered" style="width: 100%">
+        <thead>
+            <tr>
+                <th>Nombre Materia</th>
+                <th>Carrera</th>
+                <th>Cuatrimestre</th>
+                <th>Acción</th>
+            </tr>
+        </thead>
+    </table>
+</div>
+
+@section Scripts {
+    <script src="~/js/materiasFiltradas.js"></script>
+}

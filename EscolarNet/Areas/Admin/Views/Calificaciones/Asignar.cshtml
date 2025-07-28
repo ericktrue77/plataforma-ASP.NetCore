@@ -1,0 +1,55 @@
+﻿@{
+    ViewData["Title"] = "Asignar Calificación";
+    var alumno = ViewBag.Alumno as EscolarNet.Models.AplicationUser;
+    var materia = ViewBag.Materia as EscolarNet.Models.Materia;
+}
+
+<a asp-action="SeleccionarMateria" asp-route-idAlumno="@alumno.Id" class="btn btn-warning text-white m-2">
+    Regresar
+</a>
+
+<form asp-action="Asignar" method="post">
+    <input type="hidden" name="idAlumno" value="@alumno.Id" />
+    <input type="hidden" name="idMateria" value="@materia.Id" />
+
+    <div class="container mt-4">
+        <div class="row">
+            <div class="col-md-6">
+                <div class="card border-primary mb-3">
+                    <div class="card-header bg-primary text-white">Alumno</div>
+                    <div class="card-body">
+                        <p><strong>Nombre:</strong> @alumno.Nombre</p>
+                        <p><strong>Carrera:</strong> @alumno.Carrera</p>
+                        <p><strong>Periodo:</strong> @alumno.Periodo</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="card border-success mb-3">
+                    <div class="card-header bg-success text-white">Materia</div>
+                    <div class="card-body">
+                        <p><strong>Nombre:</strong> @materia.Nombre_Materia</p>
+                        <p><strong>Carrera:</strong> @materia.Nombre_Carrera</p>
+                        <p><strong>Cuatrimestre:</strong> @materia.Cuatrimestre_Materia</p>
+                        <p><strong>Tipo:</strong> @materia.Tipo_Materia</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="valor">Calificación (0 - 10):</label>
+            <input type="number" name="valor" class="form-control" step="0.1" min="0" max="10" required />
+        </div>
+
+
+        <br />
+        <button type="submit" class="btn btn-primary">Asignar Calificación</button>
+        <a asp-action="Index" class="btn btn-secondary ml-2">Volver</a>
+    </div>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

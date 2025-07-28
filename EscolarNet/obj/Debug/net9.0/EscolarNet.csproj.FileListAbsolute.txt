@@ -328,7 +328,6 @@ C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\obj\Debug\net9.
 C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\obj\Debug\net9.0\compressed\nezrqnk58p-muycvpuwrr.gz
 C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\obj\Debug\net9.0\compressed\v0zgfp0y55-87fc7y1x7t.gz
 C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\obj\Debug\net9.0\compressed\yfc7ypekbg-mlv21k5csn.gz
-C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\obj\Debug\net9.0\compressed\h3fe0o8re2-b9sayid5wm.gz
 C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\obj\Debug\net9.0\compressed\ntu56nbjuu-61n19gt1b8.gz
 C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\obj\Debug\net9.0\compressed\4fduu145v0-xtxxf3hu2r.gz
 C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\obj\Debug\net9.0\compressed\qzh4a9qkt5-bqjiyaj88i.gz
@@ -437,3 +436,8 @@ C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\bin\Debug\net9.
 C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\bin\Debug\net9.0\runtimes\win-arm64\native\e_sqlite3.dll
 C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\bin\Debug\net9.0\runtimes\win-x64\native\e_sqlite3.dll
 C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\bin\Debug\net9.0\runtimes\win-x86\native\e_sqlite3.dll
+C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\obj\Debug\net9.0\compressed\xstnymf1a0-8xfr8ck7xl.gz
+C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\obj\Debug\net9.0\compressed\h8s7254uon-2k8j8oqqzy.gz
+C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\obj\Debug\net9.0\compressed\4251aytyl3-wm1vvbqz17.gz
+C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\obj\Debug\net9.0\compressed\mji3c9zf73-ff8vnu4kvo.gz
+C:\Users\pc77\Desktop\pataformaescolarNet2\EscolarNet\EscolarNet\obj\Debug\net9.0\compressed\h3fe0o8re2-74c87viee8.gz

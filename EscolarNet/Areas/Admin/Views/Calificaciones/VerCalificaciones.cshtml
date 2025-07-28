@@ -1,0 +1,26 @@
+﻿@{
+    ViewData["Title"] = "Materias Calificadas";
+    var idAlumno = ViewBag.IdAlumno as string;
+    var nombreAlumno = ViewBag.NombreAlumno as string;
+}
+
+<a asp-action="SeleccionarMateria" asp-route-idAlumno="@idAlumno" class="btn btn-warning text-white m-2">Regresar</a>
+
+<h3 class="text-primary">Materias calificadas de @nombreAlumno</h3>
+
+<input type="hidden" id="idAlumnoSeleccionado" value="@idAlumno" />
+
+<table id="tblMateriasCalificadas" class="table table-bordered table-striped mt-4" style="width:100%">
+    <thead>
+        <tr>
+            <th>Materia</th>
+            <th>Cuatrimestre</th>
+            <th>Calificación</th>
+            <th>Acción</th>
+        </tr>
+    </thead>
+</table>
+
+@section Scripts {
+    <script src="~/js/verCalificaciones.js"></script>
+}

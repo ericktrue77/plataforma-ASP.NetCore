@@ -10,6 +10,8 @@ namespace EscolarNet.AccesoDatos.Data.Repository.IRepository
     {
         IMateriaRepository Materia {  get; }
         IUsuarioRepository Usuario { get; }
+        ICalificacionesRepository Calificaciones { get; }
+
         void Save();
     }
 }

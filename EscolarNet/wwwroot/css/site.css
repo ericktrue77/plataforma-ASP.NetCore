@@ -18,7 +18,9 @@ html {
 }
 
 body {
-  margin-bottom: 60px;
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: 0;
 }
 
 .form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
@@ -28,4 +30,81 @@ body {
 
 .form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
   text-align: start;
+}
+
+
+
+/* Sección de cards */
+.cards1 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    padding: 2rem 0;
+    
+}
+.card {
+    border: 1px solid #dee2e6;
+}
+
+.custom-card {
+    width: 18rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+    .custom-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 0 15px rgba(0, 0, 0, 0.15);
+    }
+
+.card-img-top {
+    height: 180px;
+    object-fit: cover;
+}
+
+/* Responsive para pantallas más pequeñas */
+@media (max-width: 768px) {
+    .custom-card {
+        width: 100%;
+        max-width: 90%;
+    }
+}
+
+
+
+
+.banner-container {
+    position: relative;
+    height: 70vh;
+    width: 100vw; /* fuerza a ocupar el 100% del ancho de la ventana */
+    overflow: hidden;
+    background: url('/imagenes/banner.jpg') center no-repeat;
+    background-size: cover;
+}
+
+
+
+
+/*fooooooooteeeeeer*/
+.footeeer {
+    color: #a6c3ca;
+    background-color: #1a1a1a;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: 0;
+}
+
+.parra {
+    margin: 0;
+}
+
+main{
+    margin-bottom:0;
+    padding-bottom:0;
+    border-bottom:0;
+
 }
